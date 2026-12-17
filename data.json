@@ -1,0 +1,56 @@
+{
+ "notes": [
+  {
+   "icon": "star",
+   "title": "ยินดีต้อนรับ",
+   "text": "ยินดีต้อนรับสู่ห้องเรียนครูคิม ติดตามประกาศ งาน และสื่อการสอนได้ที่นี่",
+   "link": "",
+   "linkLabel": "",
+   "date": ""
+  }
+ ],
+ "photos": [],
+ "systems": [
+  {
+   "name": "เขียนวารสารประชาสัมพันธ์",
+   "link": "https://chetdilok.github.io/school-newsletter/",
+   "desc": ""
+  },
+  {
+   "name": "ระบบติดตามนักเรียนติด ร",
+   "link": "https://script.google.com/macros/s/AKfycbxSZovO05-5nCR0mh3s8gOzy5ZuZVKAqmeLw2oOU2J35ZYsK0lXwquEPdXhDTqcdwei/exec",
+   "desc": ""
+  },
+  {
+   "name": "ระบบคุมการจ่ายเงินโครงการ",
+   "link": "https://script.google.com/macros/s/AKfycbxuVlbVXtvPBE2svUKaj7h7GlZntG4UjUBlOSzPT-xwdtUMG9ALuC_P7-K2oQX5o9bM/exec",
+   "desc": ""
+  }
+ ],
+ "media": [
+  {
+   "name": "แคนวา",
+   "link": "https://www.canva.com/",
+   "desc": ""
+  },
+  {
+   "name": "kahoot",
+   "link": "https://kahoot.it/",
+   "desc": ""
+  }
+ ],
+ "quiz": [
+  {
+   "name": "แบบทดสอบเก็บคะแนน",
+   "link": "https://forms.gle/JCNmCHPNTCTkfe29A",
+   "desc": "เก็บคะแนนย่อย วิทยาการคำนวณ ม.2"
+  }
+ ],
+ "about": {
+  "photo": "",
+  "name": "ครูเจตดิลก ถายา",
+  "role": "ผู้จัดทำเว็บ",
+  "bio": "",
+  "contact": ""
+ }
+}
