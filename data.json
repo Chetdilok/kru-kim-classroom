@@ -66,5 +66,55 @@
   "role": "ผู้จัดทำเว็บ",
   "bio": "",
   "contact": ""
- }
+ },
+ "links": [
+  {
+   "name": "ส่งงาน",
+   "link": "https://script.google.com/macros/s/AKfycbyqiHXoIwLNII9ye3Blo6kzBIQpKbVzFzyImqhJoIK1L6SekH7IXHgn_lHzBUIQTBEc/exec",
+   "icon": "upload",
+   "color": "yel"
+  },
+  {
+   "name": "ทำแบบทดสอบ",
+   "link": "#quiz",
+   "icon": "doc",
+   "color": "org"
+  },
+  {
+   "name": "สื่อการสอน",
+   "link": "#media",
+   "icon": "books",
+   "color": "cyan"
+  },
+  {
+   "name": "แผนการสอน",
+   "link": "https://drive.google.com/drive/u/0/folders/11MFG9d2DoksN0baFDw8HrXcBgoYclxia",
+   "icon": "scroll",
+   "color": "pink"
+  },
+  {
+   "name": "วิจัยในชั้นเรียน",
+   "link": "https://drive.google.com/drive/folders/1mM5LHHyxTfg9AXTYHh-0I4yrMQ7Eaiam?usp=sharing",
+   "icon": "scroll",
+   "color": "grn"
+  },
+  {
+   "name": "ลงทะเบียนห้องคอมฯ",
+   "link": "https://forms.gle/KnrNWL7jVEAYJyWb6",
+   "icon": "flag",
+   "color": "pur"
+  },
+  {
+   "name": "ระบบต่างๆ",
+   "link": "#systems",
+   "icon": "joy",
+   "color": "grn"
+  },
+  {
+   "name": "เกี่ยวกับเรา",
+   "link": "#about",
+   "icon": "person",
+   "color": "yel"
+  }
+ ]
 }
